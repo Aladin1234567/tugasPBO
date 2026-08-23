@@ -1,6 +1,4 @@
-# GameTopUp - Aplikasi Top Up Game Sederhana (PBO Dart)
-
-Aplikasi konsol interaktif berbasis bahasa pemrograman **Dart** yang dirancang khusus untuk memenuhi tugas mata kuliah **Pemrograman Berorientasi Objek (PBO / OOP)**.
+# GameTopUp - Aplikasi Top Up Game Sederhana
 
 Aplikasi ini dapat dijalankan langsung di terminal lokal maupun di **[DartPad](https://dartpad.dev)** (versi *single file*).
 
